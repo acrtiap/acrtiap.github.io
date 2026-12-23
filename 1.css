@@ -1,0 +1,17 @@
+/* Basic transform on hover */
+.transform-hover {
+    transition: transform 0.3s ease;
+}
+
+.transform-hover:hover {
+    transform: scale(1.05) translateY(-5px);
+}
+
+/* Rotate image on hover */
+.rotate-image {
+    transition: transform 0.4s ease;
+}
+
+.rotate-image:hover {
+    transform: rotate(10deg);
+}
